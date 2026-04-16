@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vaxscope"
+version = "1.2.0"
+description = "Machine Learning-Driven Immunogenicity Analysis with Correlates of Protection Discovery"
+authors = [{name = "Nguyen Hoang Duong", email = "duongyang475@gmail.com"}]
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "scipy>=1.10",
+    "matplotlib>=3.7",
+    "seaborn>=0.12",
+]
+
+[project.optional-dependencies]
+full = [
+    "igraph>=0.10",
+    "leidenalg>=0.10",
+    "umap-learn>=0.5",
+    "reportlab>=4.0",
+    "shap>=0.44",
+    "networkx>=3.0",
+    "python-louvain>=0.16",
+    "statsmodels>=0.14",
+    "openai>=1.0",
+]
+llm = ["openai>=1.0"]
+reports = ["reportlab>=4.0"]
+shap = ["shap>=0.44"]
+graph = ["igraph>=0.10", "leidenalg>=0.10"]
+dev = ["pytest>=7.0", "pytest-cov"]
+
+[project.urls]
+Homepage = "https://github.com/duongyangyang/vaxscope"
+Repository = "https://github.com/duongyangyang/vaxscope.git"
+Changelog = "https://github.com/duongyangyang/vaxscope/blob/main/changelog.txt"
+
+[tool.setuptools.packages.find]
+where = ["src"]

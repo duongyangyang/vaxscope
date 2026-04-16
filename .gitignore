@@ -1,0 +1,50 @@
+# Python cache & compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+eggs/
+*.egg
+
+# macOS
+.DS_Store
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.env
+.venv
+venv/
+env/
+
+# Compiled extensions
+*.so
+
+# Logs
+*.log
+
+# Type checking
+.mypy_cache/
+
+# Tox
+.tox/
+
+# Generated output
+output/
+*.pdf
+
+# IDEs
+.idea/
+.vscode/
+
+.github/
+
+.claude/

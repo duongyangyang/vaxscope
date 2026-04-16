@@ -1,0 +1,40 @@
+# VaxScope — Pinned dependency versions for reproducibility
+# Generated: 2026-04-04
+# Python: 3.12
+# Platform: macOS (arm64)
+#
+# Install: pip install -r requirements-lock.txt
+# Or use: pip install -e ".[full]" for latest compatible versions
+
+# Core
+numpy==2.2.6
+pandas==2.2.2
+scikit-learn==1.8.0
+scipy==1.14.1
+matplotlib==3.10.1
+seaborn==0.13.2
+
+# Optional: LLM
+openai==2.29.0
+
+# Optional: Clustering
+igraph==1.0.0
+leidenalg==0.11.0
+python-louvain==0.16
+networkx==3.4.2
+
+# Optional: Reduction
+umap-learn==0.5.11
+
+# Optional: Reporting
+reportlab==4.4.10
+
+# Optional: Feature importance
+shap==0.51.0
+
+# Optional: Statistics
+statsmodels==0.14.4
+
+# Dev
+pytest==8.3.3
+pytest-cov==5.0.0

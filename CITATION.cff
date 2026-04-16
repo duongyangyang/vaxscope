@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use VaxScope, please cite it as below."
+title: "VaxScope: Machine Learning-Driven Immunogenicity Analysis with Correlates of Protection Discovery"
+type: software
+version: "1.2.0"
+license: MIT
+authors:
+  - name: "Nguyen Hoang Duong"
+    email: "duongyang475@gmail.com"
+repository-code: "https://github.com/duongyangyang/vaxscope.git"
+keywords:
+  - immunogenicity
+  - vaccine
+  - correlates-of-protection
+  - machine-learning
+  - biomarker-discovery
+  - clustering
